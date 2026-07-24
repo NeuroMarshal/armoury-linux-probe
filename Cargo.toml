@@ -1,0 +1,9 @@
+[package]
+name = "armoury-linux-probe"
+version = "0.1.0"
+edition = "2024"
+description = "Direct Linux capability probe and guarded controls for ASUS hardware"
+
+[profile.release]
+lto = true
+strip = true
